@@ -4,6 +4,13 @@ All notable changes to OMNIMIND are documented here. Dates are the dates the
 changes were published to this repository. OMNIMIND is a text-only skill: no
 API, no executable code, MIT licensed.
 
+## 2026-12-25
+
+- SKILL.md: added Section 11, "Decision and Evaluation Templates" — a short
+  fill-in template for hard decisions (options, criteria, trade-offs,
+  assumptions, and a reversal trigger) and a per-requirement evaluation
+  checklist that requires evidence before a pass verdict.
+
 ## 2026-12-23
 
 - Added this `CHANGELOG.md`, documenting every published change from the
